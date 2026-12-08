@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d2u227svi68by"]
+
+[sub_resource type="Gradient" id="Gradient_lsynv"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xqucm"]
+gradient = SubResource("Gradient_lsynv")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="luz_poste" type="PointLight2D" unique_id=1398783570]
+color = Color(0.99762386, 1, 0.19804826, 1)
+energy = 0.6
+texture = SubResource("GradientTexture2D_xqucm")

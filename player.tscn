@@ -394,6 +394,7 @@ animations = [{
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=1490578061]
+position = Vector2(1, 1)
 motion_mode = 1
 script = ExtResource("1_b26j0")
 
@@ -407,3 +408,12 @@ sprite_frames = SubResource("SpriteFrames_86rna")
 animation = &"run_up"
 frame = 3
 frame_progress = 0.15932484
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=833369955]
+position = Vector2(1, 1)
+zoom = Vector2(2, 2)
+limit_left = 2
+limit_top = 98
+limit_right = 1154
+limit_bottom = 754
+position_smoothing_enabled = true

@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var speed: float = 300.0
+@export var speed: float = 140.0
 var last_direcao := Vector2.DOWN
 
 @onready var corpo: AnimatedSprite2D = $AnimatedSprite2D
