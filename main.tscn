@@ -1,7 +1,15 @@
 [gd_scene format=3 uid="uid://cxij7hihivah4"]
 
 [ext_resource type="PackedScene" uid="uid://dpxyql8i5e7sd" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bmngenf6vf1d7" path="res://mapa.tscn" id="2_0xm2m"]
 
 [node name="Node2D" type="Node2D" unique_id=1287258378]
 
+[node name="mapa" parent="." unique_id=1508665362 instance=ExtResource("2_0xm2m")]
+
 [node name="Player" parent="." unique_id=1490578061 instance=ExtResource("1_ig7tw")]
+position = Vector2(55, 464)
+scale = Vector2(0.5, 0.5)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=712051266]
+color = Color(0.28674617, 0.3330372, 0.5340837, 1)
